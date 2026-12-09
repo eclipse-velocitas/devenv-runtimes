@@ -21,6 +21,9 @@
         }
     },
     "config": {
+        "cmd": [
+            "--enable-databroker-v1"
+        ],
         "env": [
             "KUKSA_DATABROKER_PORT=55555",
             "KUKSA_DATABROKER_METADATA_FILE=vspec.json"
